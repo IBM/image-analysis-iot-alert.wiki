@@ -75,7 +75,7 @@ As the diagram above in the picture presents six steps. It will be best to start
 * Node-Red
 * Javascript
 * IBM Cloud Functions (serverless)
-* Watson Visual Recognition classifiers
+* Watson Visual Recognition
 
 ## Blog post 
 ### Using IBM Cloud Functions to analyze an image for the Watson IoT Platform ###
