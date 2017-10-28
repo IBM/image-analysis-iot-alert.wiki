@@ -22,7 +22,7 @@ Build a bundle of apps that will insert images into Cloudant database, analyze i
 * Live demo - [https://viz-image.mybluemix.net/](https://viz-image.mybluemix.net/)
 
 ## Video
-* Watch video - [https://youtu.be/57CWYSV5K3E](https://youtu.be/57CWYSV5K3E)
+* Watch video - [https://youtu.be/WKnrbA-N13A](https://youtu.be/WKnrbA-N13A)
 
 ## Overview
 Industrial or high tech maintenance companies usually start with a concept on how to analyze images and inform the responsible person that an action should be taken. [Our application setup in this tutorial will do that](https://github.com/IBM/image-analysis-iot-alert). 
