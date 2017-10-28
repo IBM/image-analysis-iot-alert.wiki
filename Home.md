@@ -88,6 +88,7 @@ As the diagram above in the picture presents six steps. It will be best to start
 * The response will be sent to the IoT Platform and it will register itself as a device receiving the analyzed image.
 
 * Node-RED flow will keep reading these events from this device on IoT Platform and it will trigger alerts based on image's features. For example:
+
 `iot-2/type/Device/id/motor1/evt/eventData/fmt/json`
 
 > *   `image: fire`
