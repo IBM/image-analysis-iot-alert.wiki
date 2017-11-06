@@ -77,11 +77,19 @@ As the diagram above in the picture presents six steps. It will be best to start
 * IBM Cloud Functions (serverless)
 * Watson Visual Recognition
 
-## Blog post 
-### Using IBM Cloud Functions to analyze an image for the Watson IoT Platform ###
+## Blog post
+
+Imagine you want to alert a picture you took of a scene whether from a drone or from digital camera or from a phone camera and you want to report that as quick as possible. Using IBM Cloud Functions to analyze an image for the Watson IoT Platform is one way that gives a solution for that.
+
+In this project, the app which is a standalone UI that can be easily replaced or transformed to work from within a smart device or just run it as is on a browser within your laptop or phone. This app sends an image to be processed, in this case, we are detecting the fire. If there's a fire determined by the Watson Visual Recognition, our node-red app will notify us.
+
+Several ways to trigger notifications, I chose to show a starter basic display. You can take this project with minor tweaks to a real-world use by just running it on IBM Cloud and making sure you send the alerts to designated sources.
+
+To have an overview understanding of what this project includes or does, check the following instructions:
 
 * Application takes images from devices or uploads it from local image folders to Cloudant NoSQL database
-* Couldant database, in its turn, receives the binary data and triggers an action on IBM Cloud Functions
+
+* Cloudant database, in its turn, receives the binary data and triggers an action on IBM Cloud Functions
 
 * IBM Cloud Functions Composer performs the Visual Recognition analysis and receives a response in JSON format 
 
