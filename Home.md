@@ -79,11 +79,11 @@ As the diagram above in the picture presents six steps. It will be best to start
 
 ## Blog post
 
-Imagine you want to alert a picture you took of a scene whether from a drone or from digital camera or from a phone camera and you want to report that as quick as possible. Using IBM Cloud Functions to analyze an image for the Watson IoT Platform is one way that gives a solution for that.
+Imagine you want to alert about a picture you took of a scene whether from a drone or a from digital camera or from a phone camera and you want to report that as quick as possible. Using IBM Cloud Functions to analyze an image through the Watson IoT Platform is one way that gives a solution for that.
 
-In this project, the app which is a standalone UI that can be easily replaced or transformed to work from within a smart device or just run it as is on a browser within your laptop or phone. This app sends an image to be processed, in this case, we are detecting the fire. If there's a fire determined by the Watson Visual Recognition, our node-red app will notify us.
+In this project, the app which is a standalone UI that can be easily replaced or transformed to work from within a smart devices or just run it as is on a browser within your laptop or phone. This app sends an image to be processed, in this case, we are detecting the fire (you can use it for maintenance alerts or detect anything you want). If there's a fire determined by the Watson Visual Recognition, our Node-RED app will notify us.
 
-Several ways to trigger notifications, I chose to show a starter basic display. You can take this project with minor tweaks to a real-world use by just running it on IBM Cloud and making sure you send the alerts to designated sources.
+Several ways to trigger notifications, I chose to show a starter basic display. You can take this project with minor tweaks to a real-world use by just running it on IBM Cloud and making sure you send the alerts to designated sources and with designated ways such as emails, SMS, etc.
 
 To have an overview understanding of what this project includes or does, check the following instructions:
 
@@ -105,7 +105,9 @@ To have an overview understanding of what this project includes or does, check t
 > *   `time: Tue Oct 24 2017 01:20:49 GMT+0000 (UTC)`
 
 
-**For more detailed instructions, visit our project at: [README.md](https://github.com/IBM/image-analysis-iot-alert/blob/master/README.md)**
+**It's probably the simplest serverless project example for IoT and Visual Recognition. For more detailed instructions, visit my project at: [README.md](https://github.com/IBM/image-analysis-iot-alert/blob/master/README.md)**
+
+I look forward to hear what you've come up with, using this project. 
 
 ## Related links
 
