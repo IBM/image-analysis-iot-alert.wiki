@@ -79,9 +79,13 @@ As the diagram above in the picture presents six steps. It will be best to start
 
 ## Blog post
 
-Imagine you get an alert about a picture you took of an emergency scene or an alerting situation whether from a drone, digital camera or phone camera and you need to report that as quick as possible to your company or the authorities. Developers can build applications that do just that automatically. They can accomplish this by using IBM Cloud Functions which analyzes an image, sends it to the Watson IoT Platform and then the score of this will be evaluated to trigger an alert reaching the authorities by selecting the best communication channel (email, text, push notifications, etc).
+Imagine you get an alert about a picture you took of an emergency scene or an alerting situation whether from a drone, digital camera or phone camera and you need to report that as quick as possible to your company or the authorities. 
 
-Developers have the option to develop this as a standalone application that can be easily replaced or transformed to work from within a smart devices or run it on a browser on your laptop or phone. This project sends an image for processing, in this case, we are detecting a fire (similarly, developers can use this same app for maintenance alerts or other emergency alert detections). In this instance a fire is identified by the Watson Visual Recognition, hence the Node-RED app will subsequently notify the appropriate resources.
+Developers can build applications that do just that automatically. They can accomplish this by using IBM Cloud Functions which analyzes an image, sends it to the Watson IoT Platform and then the score of this will be evaluated to trigger an alert reaching the authorities by selecting the best communication channel (email, text, push notifications, etc).
+
+Developers have the option to develop this as a standalone application that can be easily replaced or transformed to work from within a smart devices or run it on a browser on your laptop or phone. 
+
+This project sends an image for processing, in this case, we are detecting a fire (similarly, developers can use this same app for maintenance alerts or other emergency alert detections). In this instance a fire is identified by the Watson Visual Recognition, hence the Node-RED app will subsequently notify the appropriate resources.
 
 There are multiple ways to design this process. Developers can take  take this project and make minor tweaks to extend it to other real-world use cases.  Leverage the IBM Cloud and ensure you send alerts to designated sources and with designated ways for alert notifications.
 
