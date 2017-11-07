@@ -79,23 +79,23 @@ As the diagram above in the picture presents six steps. It will be best to start
 
 ## Blog post
 
-Imagine you want to alert about a picture you took of a scene whether from a drone or a from digital camera or from a phone camera and you want to report that as quick as possible. Using IBM Cloud Functions to analyze an image through the Watson IoT Platform is one way that gives a solution for that.
+Imagine you get an alert about a picture you took of an upsetting scene whether from a drone, digital camera or phone camera and you need to report that as quick as possible to the authorities. Developers can build applications that do just that automatically. They can accomplish this by using IBM Cloud Functions which analyzes images coming from the Watson IoT Platform and then triggers a pathway forward to reaching the authorities by selecting the best communication channel (email, text, etc).
 
-In this project, the app which is a standalone UI that can be easily replaced or transformed to work from within a smart devices or just run it as is on a browser within your laptop or phone. This app sends an image to be processed, in this case, we are detecting the fire (you can use it for maintenance alerts or detect anything you want). If there's a fire determined by the Watson Visual Recognition, our Node-RED app will notify us.
+Developers have the option to develop this as a standalone application that can be easily replaced or transformed to work from within a smart devices or just run it from the cloud within your laptop or phone. Let's consider a specific use case. An app sends an image for processing, in this case, we are detecting a fire (similarly, developers can use this same app for maintenance alerts or other emergency alert detections). In this instance a fire is identified by the Watson Visual Recognition, hence the Node-RED app will subsequently notify the appropriate resources.
 
-Several ways to trigger notifications, I chose to show a starter basic display. You can take this project with minor tweaks to a real-world use by just running it on IBM Cloud and making sure you send the alerts to designated sources and with designated ways such as emails, SMS, etc.
+There are multiple ways to trigger notifications; in this instance you can see a starter basic display. Developers can take  take this project and make minor tweaks to extend it to other real-world use cases.  Leverage the IBM Cloud and ensure you send alerts to designated sources and with designated ways such as emails, SMS, etc.
 
-To have an overview understanding of what this project includes or does, check the following instructions:
+Check out the following instructions to see how easy this application is easy to replicate:
 
 * Application takes images from devices or uploads it from local image folders to Cloudant NoSQL database
 
-* Cloudant database, in its turn, receives the binary data and triggers an action on IBM Cloud Functions
+* Cloudant database, in turn, receives the binary data and triggers an action on IBM Cloud Functions
 
 * IBM Cloud Functions Composer performs the Visual Recognition analysis and receives a response in JSON format 
 
-* The response will be sent to the IoT Platform and it will register itself as a device receiving the analyzed image.
+* The response is sent to the IoT Platform and registers itself as a device receiving the analyzed image.
 
-* Node-RED flow will keep reading these events from this device on IoT Platform and it will trigger alerts based on image's features. For example:
+* Node-RED flow continues to read these events from the device on the IoT Platform and triggers alerts based on the image's features. For example:
 
 `iot-2/type/Device/id/motor1/evt/eventData/fmt/json`
 
