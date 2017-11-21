@@ -44,17 +44,17 @@ This processed data is already evaluated by the visual recognition service. So N
 
 As the diagram above in the picture presents six steps. It will be best to start as the following:
 
-1) **viz-send-image-app** folder can be executed locally or be pushed to the cloud if you want
+1) **viz-send-image-app** folder can be executed locally or be pushed to the cloud if you want. This folder contains the app UI to upload and insert an image to Cloudant database. Copy/Paste your credentials from Cloudant and IoT Platform in credentials.json (in **viz-send-image-app**)
 
-2) Create a Node-RED package that includes Cloudant, IoT Platform and Visual Recognition services
+2) Cloudant database comes included in a Node-RED package, so create a Node-RED package from IBM Cloud Catalog 
 
-3) Create IBM Functions from the Catalog
+3) Create IBM Functions from the Catalog (previously OpenWhisk). Copy/Paste your credentials from Cloudant, IoT Platform, Visual Recognition into credentials.cfg (in **viz-openwhisk-functions**)
 
-4) Copy/Paste your credentials from Cloudant, IoT Platform, Visual Recognition into credentials.cfg (in **viz-openwhisk-functions**) and credentials.json (in **viz-send-image-app**)
+4) Create Watson Visual Recognition service from the Catalog
 
-5) Copy/Paste the json flow in your Node-RED editor
+5) Create Watson IoT Platform as well and bind it to Node-RED package 
 
-6) Make sure that ibmiot in Node-RED have the correct information of IoT Platform
+6) Copy/Paste the json flow in your Node-RED editor. Make sure that ibmiot in Node-RED have the correct information from the IoT Platform
 
 > Make sure you can see the Internet of Things Platform, Visual Recognition and Cloudant services available in your Bluemix: Dashboard -> Connections.
 
